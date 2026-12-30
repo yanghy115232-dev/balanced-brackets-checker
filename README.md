@@ -1,14 +1,9 @@
-# Balanced brackets checker
+# Balanced Brackets Checker
 
-Entry for make.fun bounty "First to pass: balanced brackets checker"
-(make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc).
+![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc.svg)
+![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc/yanghy115232-dev/balanced-brackets-checker/rank.svg)
+![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc/yanghy115232-dev/balanced-brackets-checker/reward.svg)
 
-Reads UTF-8 lines from stdin. For each line, counts only () [] {};
-all other characters are ignored. Prints `true` if every bracket opened
-on that line is closed later on the same line in reverse order (empty
-line is balanced), otherwise `false`. One verdict per line, input order.
+Entry for [make.fun](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc).
 
-Run: `python3 check.py < input.txt`
-
-Verified locally 2026-12-30: ()[] -> true, ([)] -> false,
-empty -> true, abc{def} -> true, (( -> false.
+Reads lines from stdin, prints true/false for balanced brackets.
